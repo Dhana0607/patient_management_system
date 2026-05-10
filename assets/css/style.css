@@ -1,0 +1,13 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.table {
+    background-color: white;
+}
+
+.form-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
